@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Wanderlust Travel – Discover the world's most stunning destinations. Book your dream vacation today." />
+  <title>Wanderlust Travel | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Outfit:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <i class="fa-solid fa-earth-americas"></i>
+      <span>Wanderlust</span>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="destinations.html">Destinations</a></li>
+      <li><a href="packages.html">Packages</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="booking.html">Book Now</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-img-placeholder"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow"><i class="fa-solid fa-star"></i> Your Next Adventure Awaits</p>
+      <h1 class="hero-title">Discover the<br /><span>World's Beauty</span></h1>
+      <p class="hero-tagline">From snow-capped mountains to sun-kissed beaches — every journey begins with a single
+        step. Let us guide yours.</p>
+      <div class="hero-actions">
+        <a href="destinations.html" class="btn btn-primary" id="explore-btn">Explore Destinations <i
+            class="fa-solid fa-arrow-right"></i></a>
+        <a href="packages.html" class="btn btn-ghost" id="view-pkgs-btn">View Packages</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Countries</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">200+</span><span class="stat-label">Destinations</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Happy Travelers</span></div>
+      </div>
+    </div>
+    <div class="scroll-indicator"><span></span></div>
+  </section>
+
+  <!-- ABOUT STRIP -->
+  <section class="about-strip" id="about">
+    <div class="container">
+      <div class="about-inner">
+        <div class="about-img-wrap">
+          <div class="about-img-placeholder">
+            <i class="fa-solid fa-globe about-img-icon"></i>
+          </div>
+          <div class="about-badge">
+            <span class="about-badge-num">15+</span>
+            <span class="about-badge-txt">Years of<br>Experience</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="section-eyebrow">Who We Are</p>
+          <h2 class="section-title">Travel Experts You Can Trust</h2>
+          <p class="about-desc">We are a passionate team of travel enthusiasts dedicated to crafting unforgettable
+            journeys. From exotic tropical islands to ancient cultural capitals, we bring the world's wonders within
+            your reach — safely, comfortably, and memorably.</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="about-feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <div>
+                <h4>Safe Travel</h4>
+                <p>Fully insured trips with 24/7 support</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon"><i class="fa-solid fa-tag"></i></div>
+              <div>
+                <h4>Best Price</h4>
+                <p>Guaranteed lowest prices, always</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+              <div>
+                <h4>200+ Destinations</h4>
+                <p>Across 50+ countries worldwide</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="about-feature-icon"><i class="fa-solid fa-headset"></i></div>
+              <div>
+                <h4>24/7 Support</h4>
+                <p>Always here when you need us</p>
+              </div>
+            </div>
+          </div>
+          <a href="destinations.html" class="btn btn-primary" id="about-explore-btn">Explore Destinations <i
+              class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POPULAR DESTINATIONS PREVIEW -->
+  <section class="section destinations" id="destinations">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Where To Go</p>
+        <h2 class="section-title">Popular Destinations</h2>
+        <p class="section-subtitle">Hand-picked places loved by thousands of travelers around the globe.</p>
+      </div>
+      <div class="destinations-grid">
+        <!-- Card 1 -->
+        <div class="dest-card" id="dest-bali">
+          <div class="card-img-wrap">
+            <div class="card-img-placeholder" style="background:linear-gradient(135deg,#a8edea,#fed6e3);"></div>
+            <span class="card-badge"><i class="fa-solid fa-umbrella-beach"></i> Beach</span>
+          </div>
+          <div class="card-body">
+            <div class="card-location"><i class="fa-solid fa-location-dot"></i> Bali, Indonesia</div>
+            <h3 class="card-title">Bali Paradise</h3>
+            <p class="card-desc">Escape to the Island of Gods — terraced rice fields, sacred temples, and pristine
+              beaches all await.</p>
+            <div class="card-footer">
+              <span class="card-price">From <strong>$899</strong></span>
+              <a href="destinations.html#dest-bali" class="btn btn-sm btn-accent" id="view-bali">View Details</a>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="dest-card" id="dest-paris">
+          <div class="card-img-wrap">
+            <div class="card-img-placeholder" style="background:linear-gradient(135deg,#c3cfe2,#f5f7fa);"></div>
+            <span class="card-badge"><i class="fa-solid fa-city"></i> City</span>
+          </div>
+          <div class="card-body">
+            <div class="card-location"><i class="fa-solid fa-location-dot"></i> Paris, France</div>
+            <h3 class="card-title">Paris Romance</h3>
+            <p class="card-desc">Stroll along the Seine, marvel at the Eiffel Tower at dusk, and indulge in world-class
+              cuisine.</p>
+            <div class="card-footer">
+              <span class="card-price">From <strong>$1,299</strong></span>
+              <a href="destinations.html#dest-paris" class="btn btn-sm btn-accent" id="view-paris">View Details</a>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="dest-card" id="dest-maldives">
+          <div class="card-img-wrap">
+            <div class="card-img-placeholder" style="background:linear-gradient(135deg,#43e97b,#38f9d7);"></div>
+            <span class="card-badge"><i class="fa-solid fa-fish"></i> Island</span>
+          </div>
+          <div class="card-body">
+            <div class="card-location"><i class="fa-solid fa-location-dot"></i> Maldives</div>
+            <h3 class="card-title">Maldives Escape</h3>
+            <p class="card-desc">Crystal-clear lagoons, overwater bungalows, and breathtaking coral reefs — the ultimate
+              retreat.</p>
+            <div class="card-footer">
+              <span class="card-price">From <strong>$2,199</strong></span>
+              <a href="destinations.html#dest-maldives" class="btn btn-sm btn-accent" id="view-maldives">View
+                Details</a>
+            </div>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="dest-card" id="dest-kyoto">
+          <div class="card-img-wrap">
+            <div class="card-img-placeholder" style="background:linear-gradient(135deg,#f093fb,#f5576c);"></div>
+            <span class="card-badge"><i class="fa-solid fa-torii-gate"></i> Culture</span>
+          </div>
+          <div class="card-body">
+            <div class="card-location"><i class="fa-solid fa-location-dot"></i> Kyoto, Japan</div>
+            <h3 class="card-title">Kyoto Serenity</h3>
+            <p class="card-desc">Ancient shrines, cherry blossom trails, and matcha tea ceremonies — Japan's timeless
+              soul.</p>
+            <div class="card-footer">
+              <span class="card-price">From <strong>$1,599</strong></span>
+              <a href="destinations.html#dest-kyoto" class="btn btn-sm btn-accent" id="view-kyoto">View Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:48px;">
+        <a href="destinations.html" class="btn btn-primary" id="all-dest-btn">View All Destinations <i
+            class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOUR PACKAGES PREVIEW -->
+  <section class="section packages" id="packages">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">What We Offer</p>
+        <h2 class="section-title">Tour Packages</h2>
+        <p class="section-subtitle">All-inclusive curated travel experiences designed for every type of explorer.</p>
+      </div>
+      <div class="packages-grid">
+        <!-- Package 1 -->
+        <div class="pkg-card" id="pkg-alpine">
+          <div class="pkg-img-wrap">
+            <div class="pkg-img-placeholder" style="background:linear-gradient(160deg,#0093E9,#80D0C7);"></div>
+            <div class="pkg-badge-wrap"><span class="pkg-tag"><i class="fa-solid fa-fire"></i> Bestseller</span></div>
+          </div>
+          <div class="pkg-body">
+            <h3 class="pkg-name">Alpine Adventure Pack</h3>
+            <div class="pkg-meta">
+              <span><i class="fa-regular fa-clock"></i> 7 Days / 6 Nights</span>
+              <span><i class="fa-solid fa-users"></i> Max 12 People</span>
+            </div>
+            <ul class="pkg-includes">
+              <li><i class="fa-solid fa-check"></i> Hotel &amp; Transfers</li>
+              <li><i class="fa-solid fa-check"></i> Daily Breakfast</li>
+              <li><i class="fa-solid fa-check"></i> Guided Hikes</li>
+            </ul>
+            <div class="pkg-footer">
+              <div class="pkg-price"><span>$</span>1,299<span class="per">/person</span></div>
+              <a href="booking.html" class="btn btn-primary" id="book-alpine">Book Now</a>
+            </div>
+          </div>
+        </div>
+        <!-- Package 2 -->
+        <div class="pkg-card pkg-featured" id="pkg-luxury">
+          <div class="pkg-img-wrap">
+            <div class="pkg-img-placeholder" style="background:linear-gradient(160deg,#f7971e,#ffd200);"></div>
+            <div class="pkg-badge-wrap"><span class="pkg-tag"><i class="fa-solid fa-star"></i> Featured</span></div>
+          </div>
+          <div class="pkg-body">
+            <h3 class="pkg-name">Luxury Island Retreat</h3>
+            <div class="pkg-meta">
+              <span><i class="fa-regular fa-clock"></i> 10 Days / 9 Nights</span>
+              <span><i class="fa-solid fa-users"></i> Max 8 People</span>
+            </div>
+            <ul class="pkg-includes">
+              <li><i class="fa-solid fa-check"></i> 5-Star Resort Stay</li>
+              <li><i class="fa-solid fa-check"></i> Full Board Meals</li>
+              <li><i class="fa-solid fa-check"></i> Spa &amp; Diving</li>
+            </ul>
+            <div class="pkg-footer">
+              <div class="pkg-price"><span>$</span>3,499<span class="per">/person</span></div>
+              <a href="booking.html" class="btn btn-primary" id="book-luxury">Book Now</a>
+            </div>
+          </div>
+        </div>
+        <!-- Package 3 -->
+        <div class="pkg-card" id="pkg-cultural">
+          <div class="pkg-img-wrap">
+            <div class="pkg-img-placeholder" style="background:linear-gradient(160deg,#4facfe,#00f2fe);"></div>
+            <div class="pkg-badge-wrap"><span class="pkg-tag"><i class="fa-solid fa-globe"></i> Cultural</span></div>
+          </div>
+          <div class="pkg-body">
+            <h3 class="pkg-name">Asian Culture Tour</h3>
+            <div class="pkg-meta">
+              <span><i class="fa-regular fa-clock"></i> 14 Days / 13 Nights</span>
+              <span><i class="fa-solid fa-users"></i> Max 16 People</span>
+            </div>
+            <ul class="pkg-includes">
+              <li><i class="fa-solid fa-check"></i> Multi-city Hotels</li>
+              <li><i class="fa-solid fa-check"></i> All Flights</li>
+              <li><i class="fa-solid fa-check"></i> Local Experiences</li>
+            </ul>
+            <div class="pkg-footer">
+              <div class="pkg-price"><span>$</span>2,199<span class="per">/person</span></div>
+              <a href="booking.html" class="btn btn-primary" id="book-cultural">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:48px;">
+        <a href="packages.html" class="btn btn-ghost" id="all-pkgs-btn">View All Packages <i
+            class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY TEASER -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Visual Journey</p>
+        <h2 class="section-title">Photo Gallery</h2>
+        <p class="section-subtitle">A glimpse of the breathtaking moments captured by our travelers.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-large" id="gal-1">
+          <div class="gal-placeholder" style="background:linear-gradient(135deg,#667eea,#764ba2);"></div>
+          <div class="gal-overlay"><i class="fa-solid fa-expand"></i><span>Mountains</span></div>
+        </div>
+        <div class="gallery-item" id="gal-2">
+          <div class="gal-placeholder" style="background:linear-gradient(135deg,#f7971e,#ffd200);"></div>
+          <div class="gal-overlay"><i class="fa-solid fa-expand"></i><span>Sunset</span></div>
+        </div>
+        <div class="gallery-item" id="gal-3">
+          <div class="gal-placeholder" style="background:linear-gradient(135deg,#43e97b,#38f9d7);"></div>
+          <div class="gal-overlay"><i class="fa-solid fa-expand"></i><span>Beach</span></div>
+        </div>
+        <div class="gallery-item" id="gal-4">
+          <div class="gal-placeholder" style="background:linear-gradient(135deg,#a8edea,#fed6e3);"></div>
+          <div class="gal-overlay"><i class="fa-solid fa-expand"></i><span>Forest</span></div>
+        </div>
+        <div class="gallery-item gallery-tall" id="gal-5">
+          <div class="gal-placeholder" style="background:linear-gradient(135deg,#f093fb,#f5576c);"></div>
+          <div class="gal-overlay"><i class="fa-solid fa-expand"></i><span>City Lights</span></div>
+        </div>
+        <div class="gallery-item" id="gal-6">
+          <div class="gal-placeholder" style="background:linear-gradient(135deg,#4facfe,#00f2fe);"></div>
+          <div class="gal-overlay"><i class="fa-solid fa-expand"></i><span>Ocean</span></div>
+        </div>
+        <div class="gallery-item" id="gal-7">
+          <div class="gal-placeholder" style="background:linear-gradient(135deg,#0093E9,#80D0C7);"></div>
+          <div class="gal-overlay"><i class="fa-solid fa-expand"></i><span>Desert</span></div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:48px;">
+        <a href="gallery.html" class="btn btn-primary" id="view-gallery-btn">View Full Gallery <i
+            class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section class="cta-strip" id="cta">
+    <div class="container">
+      <h2>Ready to Start Your Adventure?</h2>
+      <p>Let our travel experts craft the perfect itinerary just for you — tailored to your budget, timeline, and dream
+        destinations.</p>
+      <div class="cta-actions">
+        <a href="booking.html" class="btn btn-white" id="cta-book-btn"><i class="fa-solid fa-calendar-check"></i> Book
+          Now</a>
+        <a href="contact.html" class="btn btn-ghost" id="cta-contact-btn">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand"><i class="fa-solid fa-earth-americas"></i><span>Wanderlust</span></div>
+          <p class="footer-about">We are a passionate team of travel enthusiasts dedicated to creating unforgettable
+            journeys across the globe.</p>
+          <div class="social-links">
+            <a href="#" class="social-icon" id="social-fb"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon" id="social-ig"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon" id="social-tw"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-icon" id="social-yt"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" class="social-icon" id="social-pin"><i class="fa-brands fa-pinterest-p"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+            <li><a href="destinations.html"><i class="fa-solid fa-chevron-right"></i> Destinations</a></li>
+            <li><a href="packages.html"><i class="fa-solid fa-chevron-right"></i> Tour Packages</a></li>
+            <li><a href="gallery.html"><i class="fa-solid fa-chevron-right"></i> Gallery</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Popular Places</h4>
+          <ul class="footer-links">
+            <li><a href="destinations.html"><i class="fa-solid fa-chevron-right"></i> Bali, Indonesia</a></li>
+            <li><a href="destinations.html"><i class="fa-solid fa-chevron-right"></i> Paris, France</a></li>
+            <li><a href="destinations.html"><i class="fa-solid fa-chevron-right"></i> Maldives</a></li>
+            <li><a href="destinations.html"><i class="fa-solid fa-chevron-right"></i> Kyoto, Japan</a></li>
+            <li><a href="destinations.html"><i class="fa-solid fa-chevron-right"></i> Santorini, Greece</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Contact Us</h4>
+          <ul class="footer-contact">
+            <li><i class="fa-solid fa-location-dot"></i><span>123 Travel Lane, Suite 4B<br />New York, NY 10001,
+                USA</span></li>
+            <li><i class="fa-solid fa-phone"></i><span>+1 (800) 123-4567</span></li>
+            <li><i class="fa-solid fa-envelope"></i><span>hello@wanderlust.com</span></li>
+            <li><i class="fa-solid fa-clock"></i><span>Mon–Fri: 9 AM – 6 PM EST</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 <strong>Wanderlust Travel</strong>. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#hero" class="back-to-top" id="back-to-top"><i class="fa-solid fa-chevron-up"></i></a>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+      document.getElementById('back-to-top').classList.toggle('visible', window.scrollY > 400);
+    });
+    hamburger.addEventListener('click', () => { hamburger.classList.toggle('open'); navLinks.classList.toggle('open'); });
+    document.querySelectorAll('.nav-links a').forEach(l => l.addEventListener('click', () => { hamburger.classList.remove('open'); navLinks.classList.remove('open'); }));
+  </script>
+</body>
+
+</html>
